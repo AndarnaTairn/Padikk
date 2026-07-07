@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-display: 'Poppins', var(--font-sans);
+
+  /* Color Palette (Light Mode Default) */
+  --color-bg: #f8fafc;           /* Slate 50 */
+  --color-surface: #ffffff;      /* White */
+  --color-border: #e2e8f0;       /* Slate 200 */
+  --color-text-primary: #0f172a;  /* Slate 900 */
+  --color-text-secondary: #475569;/* Slate 600 */
+  --color-text-muted: #94a3b8;   /* Slate 400 */
+  
+  --color-primary: #4f46e5;       /* Indigo 600 */
+  --color-primary-hover: #4338ca; /* Indigo 700 */
+  --color-primary-light: #eeebff; /* Light Indigo */
+
+  --color-secondary: #7c3aed;     /* Violet 600 */
+  --color-secondary-hover: #6d28d9;/* Violet 700 */
+  --color-secondary-light: #f5f3ff;/* Light Violet */
+
+  --color-success: #059669;       /* Emerald 600 */
+  --color-success-light: #ecfdf5; /* Light Emerald */
+
+  --color-warning: #d97706;       /* Amber 600 */
+  --color-warning-light: #fef3c7; /* Light Amber */
+
+  --color-error: #e11d48;         /* Rose 600 */
+  --color-error-light: #fff1f2;   /* Light Rose */
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+}
+
+/* Adaptive Dark Mode - System Preference */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --color-bg: #0b0d16;           /* Deep Dark Space Blue */
+    --color-surface: #121422;      /* Slate-Indigo Dark surface */
+    --color-border: #1e293b;       /* Slate 800 */
+    --color-text-primary: #f8fafc;  /* Slate 50 */
+    --color-text-secondary: #cbd5e1;/* Slate 300 */
+    --color-text-muted: #64748b;   /* Slate 500 */
+
+    --color-primary: #6366f1;       /* Indigo 500 */
+    --color-primary-hover: #818cf8; /* Indigo 400 */
+    --color-primary-light: #1e1b4b; /* Dark Indigo */
+
+    --color-secondary: #8b5cf6;     /* Violet 500 */
+    --color-secondary-hover: #a78bfa;/* Violet 400 */
+    --color-secondary-light: #2e1065;/* Dark Violet */
+
+    --color-success: #10b981;       /* Emerald 500 */
+    --color-success-light: #064e3b; /* Dark Emerald */
+
+    --color-warning: #f59e0b;       /* Amber 500 */
+    --color-warning-light: #78350f; /* Dark Amber */
+
+    --color-error: #f43f5e;         /* Rose 500 */
+    --color-error-light: #4c0519;   /* Dark Rose */
+
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Adaptive Dark Mode - Manual Class Selector */
+.dark {
+  --color-bg: #0b0d16;
+  --color-surface: #121422;
+  --color-border: #1e293b;
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #64748b;
+
+  --color-primary: #6366f1;
+  --color-primary-hover: #818cf8;
+  --color-primary-light: #1e1b4b;
+
+  --color-secondary: #8b5cf6;
+  --color-secondary-hover: #a78bfa;
+  --color-secondary-light: #2e1065;
+
+  --color-success: #10b981;
+  --color-success-light: #064e3b;
+
+  --color-warning: #f59e0b;
+  --color-warning-light: #78350f;
+
+  --color-error: #f43f5e;
+  --color-error-light: #4c0519;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+}
+
+/* Spacing system */
+/* (Handled by Tailwind default spacing) */
+
+/* Custom Radii mapping */
+/* (Handled in tailwind.config.js) */
+
+/* Animations */
+@keyframes float-animation {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Global Reset Styles */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text-secondary);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+/* Base Component Classes */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+  outline: none;
+  user-select: none;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--color-secondary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+.btn-secondary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  border-color: var(--color-border);
+}
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--color-text-secondary);
+}
+.btn-ghost:hover:not(:disabled) {
+  background-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.card-premium {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.card-premium:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.input-premium {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.input-premium:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+/* Custom Scrollbar for Journey Layout */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
