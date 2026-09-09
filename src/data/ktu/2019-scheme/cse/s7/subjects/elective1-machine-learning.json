@@ -1,0 +1,54 @@
+﻿{
+  "id": "ktu-2019-cse-s7-machine-learning",
+  "name": "Machine Learning",
+  "type": "elective",
+  "modules": [
+    {
+      "id": "ktu-ml-m1",
+      "title": "Module 1: Introduction to Machine Learning",
+      "topics": [
+        { "id": "ktu-ml-m1-t1", "title": "Types of Learning: Supervised, Unsupervised, Reinforcement", "estimatedMinutes": 45, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-ml-m1-t2", "title": "Linear Regression and Gradient Descent", "estimatedMinutes": 55, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-ml-m1-t3", "title": "Logistic Regression", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-ml-m1-t4", "title": "Overfitting, Regularization: L1 and L2", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-ml-m2",
+      "title": "Module 2: Classification Algorithms",
+      "topics": [
+        { "id": "ktu-ml-m2-t1", "title": "Decision Trees and Random Forests", "estimatedMinutes": 55, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-ml-m2-t2", "title": "Naive Bayes Classifier", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-ml-m2-t3", "title": "K-Nearest Neighbours", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-ml-m2-t4", "title": "Support Vector Machines", "estimatedMinutes": 60, "difficulty": "hard", "xp": 45, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-ml-m3",
+      "title": "Module 3: Neural Networks",
+      "topics": [
+        { "id": "ktu-ml-m3-t1", "title": "Perceptron and Multi-Layer Networks", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-ml-m3-t2", "title": "Backpropagation Algorithm", "estimatedMinutes": 60, "difficulty": "hard", "xp": 45, "resources": [] },
+        { "id": "ktu-ml-m3-t3", "title": "Activation Functions and Vanishing Gradient", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-ml-m4",
+      "title": "Module 4: Unsupervised Learning",
+      "topics": [
+        { "id": "ktu-ml-m4-t1", "title": "K-Means Clustering", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-ml-m4-t2", "title": "Hierarchical Clustering", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-ml-m4-t3", "title": "Principal Component Analysis", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-ml-m5",
+      "title": "Module 5: Ensemble Methods and Model Evaluation",
+      "topics": [
+        { "id": "ktu-ml-m5-t1", "title": "Bagging and Boosting: AdaBoost", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-ml-m5-t2", "title": "Cross-Validation and Bias-Variance Tradeoff", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-ml-m5-t3", "title": "Performance Metrics: Precision, Recall, ROC", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    }
+  ]
+}

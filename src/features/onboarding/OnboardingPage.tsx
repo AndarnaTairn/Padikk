@@ -15,6 +15,9 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+import ChoosePathScreen from "./components/ChoosePathScreen";
+import StudyLibraryPicker from "../../features/studyLibrary/StudyLibraryPicker";
+
 import { loadJourney, saveJourney } from "../../shared/storage/journeyStorage";
 import {
   parseSyllabusFromText,
@@ -30,6 +33,7 @@ import type { JourneyState, Subject } from "../../shared/types";
 // ---------------------------------------------------------------------------
 
 type OnboardingStep = 1 | 2 | 3 | 4;
+type OnboardingMode = "choose" | "library" | "upload";
 
 interface SubjectInput {
   name: string;
@@ -99,6 +103,9 @@ function ReviewModuleNode({ mod }: { mod: ParsedModule }) {
 function OnboardingPage() {
   const navigate = useNavigate();
   const [existingJourney] = useState(() => loadJourney());
+
+  // Mode state � determines which screen is shown
+  const [mode, setMode] = useState<OnboardingMode>("choose");
 
   // Form States
   const [step, setStep] = useState<OnboardingStep>(1);
@@ -267,9 +274,16 @@ function OnboardingPage() {
     }
 
     setIsGenerating(true);
+    // Yield to the browser so React can paint the loading state before the
+    // synchronous CPU-heavy work (createSubjectFromModules + generateMultiSubjectJourneyPlan
+    // + JSON.stringify) blocks the main thread.
+    await new Promise((r) => setTimeout(r, 0));
 
     try {
-      // Use cached parsedData — no re-parsing
+      // Use cached parsedData — no re-parsing.
+      // Build full subject objects (with topics) for day-plan generation,
+      // then strip topics from the stored subjects to avoid duplicating every
+      // topic object twice in localStorage (once in subjects, once in dayPlans).
       const subjectObjects: Subject[] = subjects
         .filter((s) => s.name.trim())
         .map((subj, idx) => {
@@ -278,6 +292,12 @@ function OnboardingPage() {
           return createSubjectFromModules(subj.name, data.modules);
         })
         .filter(Boolean) as Subject[];
+
+      // Lean copy: keep id/name/modules(id+title only) — topics live in dayPlans
+      const subjectsForStorage: Subject[] = subjectObjects.map((s) => ({
+        ...s,
+        modules: s.modules.map(({ id, title }) => ({ id, title, topics: [] })),
+      }));
 
       if (subjectObjects.length === 0) {
         setErrorMsg("No valid subjects to generate a journey from.");
@@ -291,7 +311,7 @@ function OnboardingPage() {
       );
 
       const newJourney: JourneyState = {
-        subjects: subjectObjects,
+        subjects: subjectsForStorage,
         duration,
         createdAt: new Date().toISOString(),
         streak: 0,
@@ -337,6 +357,20 @@ function OnboardingPage() {
 
   // Step progress indicator
   const stepLabels = ["Subjects", "Syllabi", "Review", "Duration"];
+
+  // Render mode-specific screens before the main upload flow
+  if (mode === "choose") {
+    return (
+      <ChoosePathScreen
+        onSelectLibrary={() => setMode("library")}
+        onSelectUpload={() => setMode("upload")}
+      />
+    );
+  }
+
+  if (mode === "library") {
+    return <StudyLibraryPicker onBack={() => setMode("choose")} />;
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-bg via-bg to-primary/5 flex items-center justify-center p-4">
@@ -646,7 +680,6 @@ function OnboardingPage() {
                       data?.validation.issues.some(
                         (i) => i.type === "error"
                       ) ?? false;
-
                     return (
                       <button
                         key={idx}
@@ -778,10 +811,10 @@ function OnboardingPage() {
                         setSelectedDuration(option.days);
                         setIsCustomMode(false);
                       }}
-                      className={`p-4 rounded-lg border-2 transition text-left ${
+                      className={`p-4 rounded-lg border-2 transition-all text-left ${
                         !isCustomMode && selectedDuration === option.days
-                          ? "border-primary bg-primary/10"
-                          : "border-primary/20 hover:border-primary/40"
+                          ? "border-primary bg-primary/15 ring-1 ring-primary/40"
+                          : "border-white/10 bg-white/[0.03] hover:border-primary/50 hover:bg-primary/5"
                       }`}
                     >
                       <div className="font-bold text-text-primary">
@@ -857,3 +890,4 @@ function OnboardingPage() {
 }
 
 export default OnboardingPage;
+

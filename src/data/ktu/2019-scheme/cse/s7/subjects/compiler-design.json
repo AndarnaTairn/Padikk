@@ -1,0 +1,56 @@
+﻿{
+  "id": "ktu-2019-cse-s7-compiler-design",
+  "name": "Compiler Design",
+  "type": "core",
+  "modules": [
+    {
+      "id": "ktu-cd-m1",
+      "title": "Module 1: Introduction to Compilers",
+      "topics": [
+        { "id": "ktu-cd-m1-t1", "title": "Structure of a Compiler", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cd-m1-t2", "title": "Lexical Analysis and Role of Lexer", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-cd-m1-t3", "title": "Regular Expressions and Finite Automata", "estimatedMinutes": 60, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cd-m1-t4", "title": "LEX Tool and Scanner Generation", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cd-m2",
+      "title": "Module 2: Syntax Analysis",
+      "topics": [
+        { "id": "ktu-cd-m2-t1", "title": "Context-Free Grammars", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-cd-m2-t2", "title": "Top-Down Parsing: LL(1) Parsers", "estimatedMinutes": 60, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cd-m2-t3", "title": "Bottom-Up Parsing: LR, SLR, LALR", "estimatedMinutes": 70, "difficulty": "hard", "xp": 45, "resources": [] },
+        { "id": "ktu-cd-m2-t4", "title": "YACC Tool", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cd-m3",
+      "title": "Module 3: Semantic Analysis",
+      "topics": [
+        { "id": "ktu-cd-m3-t1", "title": "Syntax-Directed Definitions", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-cd-m3-t2", "title": "Evaluation Orders for SDD", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cd-m3-t3", "title": "Type Systems and Type Checking", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cd-m3-t4", "title": "Symbol Tables", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cd-m4",
+      "title": "Module 4: Intermediate Code Generation",
+      "topics": [
+        { "id": "ktu-cd-m4-t1", "title": "Three-Address Code", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cd-m4-t2", "title": "Translation of Expressions and Control Flow", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cd-m4-t3", "title": "Backpatching", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cd-m5",
+      "title": "Module 5: Code Optimization and Generation",
+      "topics": [
+        { "id": "ktu-cd-m5-t1", "title": "Basic Blocks and Flow Graphs", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cd-m5-t2", "title": "Peephole Optimization", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cd-m5-t3", "title": "DAG Representation", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cd-m5-t4", "title": "Register Allocation and Assignment", "estimatedMinutes": 50, "difficulty": "hard", "xp": 35, "resources": [] }
+      ]
+    }
+  ]
+}

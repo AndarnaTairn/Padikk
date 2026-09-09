@@ -1,0 +1,53 @@
+﻿{
+  "id": "ktu-2019-cse-s7-soft-computing",
+  "name": "Soft Computing",
+  "type": "elective",
+  "modules": [
+    {
+      "id": "ktu-sc-m1",
+      "title": "Module 1: Fuzzy Sets and Logic",
+      "topics": [
+        { "id": "ktu-sc-m1-t1", "title": "Fuzzy Sets: Definition and Properties", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-sc-m1-t2", "title": "Membership Functions", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-sc-m1-t3", "title": "Fuzzy Operations and Relations", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-sc-m1-t4", "title": "Fuzzy Inference Systems: Mamdani, Sugeno", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-sc-m2",
+      "title": "Module 2: Neural Networks Fundamentals",
+      "topics": [
+        { "id": "ktu-sc-m2-t1", "title": "Biological and Artificial Neurons", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-sc-m2-t2", "title": "McCulloch-Pitts Neuron Model", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-sc-m2-t3", "title": "Learning Rules: Hebbian, Perceptron, Delta", "estimatedMinutes": 55, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-sc-m3",
+      "title": "Module 3: Associative Memories and Competitive Learning",
+      "topics": [
+        { "id": "ktu-sc-m3-t1", "title": "Hopfield Networks", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-sc-m3-t2", "title": "Self-Organizing Maps", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-sc-m3-t3", "title": "Radial Basis Function Networks", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-sc-m4",
+      "title": "Module 4: Genetic Algorithms",
+      "topics": [
+        { "id": "ktu-sc-m4-t1", "title": "Introduction to Genetic Algorithms", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-sc-m4-t2", "title": "Selection, Crossover, and Mutation Operators", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-sc-m4-t3", "title": "Schema Theorem and Convergence", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-sc-m5",
+      "title": "Module 5: Hybrid Systems and Applications",
+      "topics": [
+        { "id": "ktu-sc-m5-t1", "title": "Neuro-Fuzzy Systems: ANFIS", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-sc-m5-t2", "title": "Applications of Soft Computing in Engineering", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-sc-m5-t3", "title": "Swarm Intelligence: PSO and Ant Colony Optimization", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    }
+  ]
+}

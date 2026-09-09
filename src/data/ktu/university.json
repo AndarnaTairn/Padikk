@@ -1,0 +1,8 @@
+﻿{
+  "id": "ktu",
+  "name": "KTU",
+  "fullName": "APJ Abdul Kalam Technological University",
+  "schemes": [
+    { "id": "ktu-2019", "name": "2019 Scheme" }
+  ]
+}

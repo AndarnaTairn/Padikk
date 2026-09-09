@@ -1,0 +1,52 @@
+﻿{
+  "id": "ktu-2019-cse-s7-industrial-economics",
+  "name": "Industrial Economics and Foreign Trade",
+  "type": "core",
+  "modules": [
+    {
+      "id": "ktu-iet-m1",
+      "title": "Module 1: Demand and Supply Analysis",
+      "topics": [
+        { "id": "ktu-iet-m1-t1", "title": "Demand: Law, Determinants, Elasticity", "estimatedMinutes": 45, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-iet-m1-t2", "title": "Supply: Law, Determinants, Elasticity", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-iet-m1-t3", "title": "Market Equilibrium and Price Mechanism", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-iet-m2",
+      "title": "Module 2: Production and Cost Analysis",
+      "topics": [
+        { "id": "ktu-iet-m2-t1", "title": "Theory of Production: Laws of Returns", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-iet-m2-t2", "title": "Cost Concepts: Short Run and Long Run Costs", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-iet-m2-t3", "title": "Break-Even Analysis", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-iet-m3",
+      "title": "Module 3: Market Structures",
+      "topics": [
+        { "id": "ktu-iet-m3-t1", "title": "Perfect Competition", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-iet-m3-t2", "title": "Monopoly and Price Discrimination", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-iet-m3-t3", "title": "Oligopoly and Monopolistic Competition", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-iet-m4",
+      "title": "Module 4: National Income and Business Cycles",
+      "topics": [
+        { "id": "ktu-iet-m4-t1", "title": "National Income: Concepts and Measurement", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-iet-m4-t2", "title": "Business Cycles: Phases and Theories", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-iet-m4-t3", "title": "Inflation and Monetary Policy", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-iet-m5",
+      "title": "Module 5: Foreign Trade",
+      "topics": [
+        { "id": "ktu-iet-m5-t1", "title": "International Trade: Theories of Comparative Advantage", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-iet-m5-t2", "title": "Balance of Payments and Trade Policy", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-iet-m5-t3", "title": "WTO, FDI and Globalisation", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] }
+      ]
+    }
+  ]
+}

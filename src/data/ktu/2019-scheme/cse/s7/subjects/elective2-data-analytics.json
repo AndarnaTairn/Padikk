@@ -1,0 +1,52 @@
+﻿{
+  "id": "ktu-2019-cse-s7-data-analytics",
+  "name": "Data Analytics",
+  "type": "elective",
+  "modules": [
+    {
+      "id": "ktu-da-m1",
+      "title": "Module 1: Introduction to Data Analytics",
+      "topics": [
+        { "id": "ktu-da-m1-t1", "title": "Data Analytics Lifecycle", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-da-m1-t2", "title": "Data Preprocessing: Cleaning and Transformation", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-da-m1-t3", "title": "Exploratory Data Analysis", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-da-m2",
+      "title": "Module 2: Statistical Analysis",
+      "topics": [
+        { "id": "ktu-da-m2-t1", "title": "Descriptive Statistics and Visualization", "estimatedMinutes": 45, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-da-m2-t2", "title": "Hypothesis Testing and P-Values", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-da-m2-t3", "title": "Regression Analysis", "estimatedMinutes": 55, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-da-m3",
+      "title": "Module 3: Big Data Technologies",
+      "topics": [
+        { "id": "ktu-da-m3-t1", "title": "Hadoop Ecosystem: HDFS and MapReduce", "estimatedMinutes": 55, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-da-m3-t2", "title": "Apache Spark: RDD and DataFrames", "estimatedMinutes": 60, "difficulty": "hard", "xp": 45, "resources": [] },
+        { "id": "ktu-da-m3-t3", "title": "NoSQL Databases: MongoDB, Cassandra", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-da-m4",
+      "title": "Module 4: Data Mining",
+      "topics": [
+        { "id": "ktu-da-m4-t1", "title": "Association Rule Mining: Apriori, FP-Growth", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-da-m4-t2", "title": "Classification Techniques in Data Mining", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-da-m4-t3", "title": "Anomaly Detection", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-da-m5",
+      "title": "Module 5: Visualization and Reporting",
+      "topics": [
+        { "id": "ktu-da-m5-t1", "title": "Data Visualization Principles", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-da-m5-t2", "title": "Dashboards with Tableau / Power BI", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-da-m5-t3", "title": "Storytelling with Data", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] }
+      ]
+    }
+  ]
+}

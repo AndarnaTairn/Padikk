@@ -54,3 +54,5 @@ export interface JourneyState {
   lastActiveDate: string | null; // YYYY-MM-DD when the user was last active
   currentSimulatedDate?: string; // YYYY-MM-DD (For Dev Mode override, defaults to real today)
 }
+
+export * from './studyLibrary';
