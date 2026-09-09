@@ -267,9 +267,16 @@ function OnboardingPage() {
     }
 
     setIsGenerating(true);
+    // Yield to the browser so React can paint the loading state before the
+    // synchronous CPU-heavy work (createSubjectFromModules + generateMultiSubjectJourneyPlan
+    // + JSON.stringify) blocks the main thread.
+    await new Promise((r) => setTimeout(r, 0));
 
     try {
-      // Use cached parsedData — no re-parsing
+      // Use cached parsedData — no re-parsing.
+      // Build full subject objects (with topics) for day-plan generation,
+      // then strip topics from the stored subjects to avoid duplicating every
+      // topic object twice in localStorage (once in subjects, once in dayPlans).
       const subjectObjects: Subject[] = subjects
         .filter((s) => s.name.trim())
         .map((subj, idx) => {
@@ -278,6 +285,12 @@ function OnboardingPage() {
           return createSubjectFromModules(subj.name, data.modules);
         })
         .filter(Boolean) as Subject[];
+
+      // Lean copy: keep id/name/modules(id+title only) — topics live in dayPlans
+      const subjectsForStorage: Subject[] = subjectObjects.map((s) => ({
+        ...s,
+        modules: s.modules.map(({ id, title }) => ({ id, title, topics: [] })),
+      }));
 
       if (subjectObjects.length === 0) {
         setErrorMsg("No valid subjects to generate a journey from.");
@@ -291,7 +304,7 @@ function OnboardingPage() {
       );
 
       const newJourney: JourneyState = {
-        subjects: subjectObjects,
+        subjects: subjectsForStorage,
         duration,
         createdAt: new Date().toISOString(),
         streak: 0,
@@ -778,10 +791,10 @@ function OnboardingPage() {
                         setSelectedDuration(option.days);
                         setIsCustomMode(false);
                       }}
-                      className={`p-4 rounded-lg border-2 transition text-left ${
+                      className={`p-4 rounded-lg border-2 transition-all text-left ${
                         !isCustomMode && selectedDuration === option.days
-                          ? "border-primary bg-primary/10"
-                          : "border-primary/20 hover:border-primary/40"
+                          ? "border-primary bg-primary/15 ring-1 ring-primary/40"
+                          : "border-white/10 bg-white/[0.03] hover:border-primary/50 hover:bg-primary/5"
                       }`}
                     >
                       <div className="font-bold text-text-primary">
