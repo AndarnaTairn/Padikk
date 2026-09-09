@@ -1,0 +1,52 @@
+﻿{
+  "id": "ktu-2019-cse-s7-distributed-computing",
+  "name": "Distributed Computing",
+  "type": "core",
+  "modules": [
+    {
+      "id": "ktu-dc-m1",
+      "title": "Module 1: Introduction to Distributed Systems",
+      "topics": [
+        { "id": "ktu-dc-m1-t1", "title": "Goals and Challenges of Distributed Systems", "estimatedMinutes": 45, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-dc-m1-t2", "title": "System Models: Architectural and Fundamental", "estimatedMinutes": 50, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-dc-m1-t3", "title": "Communication: RPC and Message Passing", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-dc-m2",
+      "title": "Module 2: Synchronization",
+      "topics": [
+        { "id": "ktu-dc-m2-t1", "title": "Clock Synchronization: Cristian, Berkeley, NTP", "estimatedMinutes": 55, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-dc-m2-t2", "title": "Logical Clocks: Lamport Timestamps, Vector Clocks", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-dc-m2-t3", "title": "Mutual Exclusion in Distributed Systems", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-dc-m3",
+      "title": "Module 3: Naming and Replication",
+      "topics": [
+        { "id": "ktu-dc-m3-t1", "title": "Naming: Flat, Structured, Attribute-Based", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-dc-m3-t2", "title": "Replication and Consistency Models", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-dc-m3-t3", "title": "Replication Protocols: Primary-Backup, Quorum", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-dc-m4",
+      "title": "Module 4: Fault Tolerance",
+      "topics": [
+        { "id": "ktu-dc-m4-t1", "title": "Introduction to Fault Tolerance", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-dc-m4-t2", "title": "Distributed Commit Protocols: 2PC, 3PC", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-dc-m4-t3", "title": "Recovery: Checkpointing and Message Logging", "estimatedMinutes": 50, "difficulty": "hard", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-dc-m5",
+      "title": "Module 5: Distributed File Systems and Security",
+      "topics": [
+        { "id": "ktu-dc-m5-t1", "title": "Distributed File Systems: NFS, AFS", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-dc-m5-t2", "title": "Security in Distributed Systems", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-dc-m5-t3", "title": "Case Study: Google File System, MapReduce", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    }
+  ]
+}

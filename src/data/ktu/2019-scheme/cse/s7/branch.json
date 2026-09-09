@@ -1,0 +1,32 @@
+﻿{
+  "id": "ktu-2019-s7-cse",
+  "name": "Computer Science and Engineering",
+  "shortName": "CSE",
+  "coreSubjectFiles": [
+    "compiler-design.json",
+    "computer-networks.json",
+    "distributed-computing.json",
+    "industrial-economics.json"
+  ],
+  "labSubjectFiles": [],
+  "electiveGroups": [
+    {
+      "id": "ktu-2019-s7-cse-pe1",
+      "label": "Professional Elective 1",
+      "optionFiles": [
+        "elective1-machine-learning.json",
+        "elective1-soft-computing.json",
+        "elective1-pattern-recognition.json"
+      ]
+    },
+    {
+      "id": "ktu-2019-s7-cse-pe2",
+      "label": "Professional Elective 2",
+      "optionFiles": [
+        "elective2-computer-vision.json",
+        "elective2-nlp.json",
+        "elective2-data-analytics.json"
+      ]
+    }
+  ]
+}

@@ -15,6 +15,9 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+import ChoosePathScreen from "./components/ChoosePathScreen";
+import StudyLibraryPicker from "../../features/studyLibrary/StudyLibraryPicker";
+
 import { loadJourney, saveJourney } from "../../shared/storage/journeyStorage";
 import {
   parseSyllabusFromText,
@@ -30,6 +33,7 @@ import type { JourneyState, Subject } from "../../shared/types";
 // ---------------------------------------------------------------------------
 
 type OnboardingStep = 1 | 2 | 3 | 4;
+type OnboardingMode = "choose" | "library" | "upload";
 
 interface SubjectInput {
   name: string;
@@ -99,6 +103,9 @@ function ReviewModuleNode({ mod }: { mod: ParsedModule }) {
 function OnboardingPage() {
   const navigate = useNavigate();
   const [existingJourney] = useState(() => loadJourney());
+
+  // Mode state � determines which screen is shown
+  const [mode, setMode] = useState<OnboardingMode>("choose");
 
   // Form States
   const [step, setStep] = useState<OnboardingStep>(1);
@@ -350,6 +357,20 @@ function OnboardingPage() {
 
   // Step progress indicator
   const stepLabels = ["Subjects", "Syllabi", "Review", "Duration"];
+
+  // Render mode-specific screens before the main upload flow
+  if (mode === "choose") {
+    return (
+      <ChoosePathScreen
+        onSelectLibrary={() => setMode("library")}
+        onSelectUpload={() => setMode("upload")}
+      />
+    );
+  }
+
+  if (mode === "library") {
+    return <StudyLibraryPicker onBack={() => setMode("choose")} />;
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-bg via-bg to-primary/5 flex items-center justify-center p-4">
@@ -659,7 +680,6 @@ function OnboardingPage() {
                       data?.validation.issues.some(
                         (i) => i.type === "error"
                       ) ?? false;
-
                     return (
                       <button
                         key={idx}
@@ -870,3 +890,4 @@ function OnboardingPage() {
 }
 
 export default OnboardingPage;
+

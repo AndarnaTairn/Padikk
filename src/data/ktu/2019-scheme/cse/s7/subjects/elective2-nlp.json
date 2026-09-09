@@ -1,0 +1,52 @@
+﻿{
+  "id": "ktu-2019-cse-s7-nlp",
+  "name": "Speech and Natural Language Processing",
+  "type": "elective",
+  "modules": [
+    {
+      "id": "ktu-nlp-m1",
+      "title": "Module 1: Introduction to NLP",
+      "topics": [
+        { "id": "ktu-nlp-m1-t1", "title": "Language Ambiguity and NLP Challenges", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-nlp-m1-t2", "title": "Morphological Analysis and Stemming", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-nlp-m1-t3", "title": "Part-of-Speech Tagging", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-nlp-m2",
+      "title": "Module 2: Syntax and Parsing",
+      "topics": [
+        { "id": "ktu-nlp-m2-t1", "title": "Context-Free Grammars for Natural Language", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-nlp-m2-t2", "title": "Parsing Algorithms: CYK, Earley", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-nlp-m2-t3", "title": "Dependency Parsing", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-nlp-m3",
+      "title": "Module 3: Semantics and Discourse",
+      "topics": [
+        { "id": "ktu-nlp-m3-t1", "title": "Lexical Semantics and Word Sense Disambiguation", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-nlp-m3-t2", "title": "Semantic Role Labelling", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-nlp-m3-t3", "title": "Coreference Resolution", "estimatedMinutes": 45, "difficulty": "hard", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-nlp-m4",
+      "title": "Module 4: Statistical and Neural NLP",
+      "topics": [
+        { "id": "ktu-nlp-m4-t1", "title": "N-Gram Language Models", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-nlp-m4-t2", "title": "Word Embeddings: Word2Vec, GloVe", "estimatedMinutes": 55, "difficulty": "medium", "xp": 40, "resources": [] },
+        { "id": "ktu-nlp-m4-t3", "title": "Recurrent Networks for NLP", "estimatedMinutes": 55, "difficulty": "hard", "xp": 45, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-nlp-m5",
+      "title": "Module 5: Applications",
+      "topics": [
+        { "id": "ktu-nlp-m5-t1", "title": "Information Extraction: NER, Relation Extraction", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-nlp-m5-t2", "title": "Sentiment Analysis", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-nlp-m5-t3", "title": "Machine Translation: Seq2Seq and Attention", "estimatedMinutes": 60, "difficulty": "hard", "xp": 45, "resources": [] }
+      ]
+    }
+  ]
+}

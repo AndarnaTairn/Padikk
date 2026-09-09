@@ -1,0 +1,52 @@
+﻿{
+  "id": "ktu-2019-cse-s7-computer-vision",
+  "name": "Computer Vision",
+  "type": "elective",
+  "modules": [
+    {
+      "id": "ktu-cv-m1",
+      "title": "Module 1: Image Formation and Processing",
+      "topics": [
+        { "id": "ktu-cv-m1-t1", "title": "Camera Models and Image Formation", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cv-m1-t2", "title": "Image Enhancement: Filtering and Transforms", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-cv-m1-t3", "title": "Edge Detection: Sobel, Canny", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cv-m2",
+      "title": "Module 2: Feature Detection and Description",
+      "topics": [
+        { "id": "ktu-cv-m2-t1", "title": "Harris Corner Detector", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cv-m2-t2", "title": "SIFT and SURF Features", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cv-m2-t3", "title": "HOG Descriptors", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cv-m3",
+      "title": "Module 3: Segmentation",
+      "topics": [
+        { "id": "ktu-cv-m3-t1", "title": "Thresholding and Region Growing", "estimatedMinutes": 45, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-cv-m3-t2", "title": "Graph-Cut Segmentation", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cv-m3-t3", "title": "Active Contours and Snakes", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cv-m4",
+      "title": "Module 4: Object Detection and Recognition",
+      "topics": [
+        { "id": "ktu-cv-m4-t1", "title": "Viola-Jones Face Detection", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-cv-m4-t2", "title": "Convolutional Neural Networks for Vision", "estimatedMinutes": 60, "difficulty": "hard", "xp": 45, "resources": [] },
+        { "id": "ktu-cv-m4-t3", "title": "YOLO and Region-Based CNNs", "estimatedMinutes": 55, "difficulty": "hard", "xp": 45, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cv-m5",
+      "title": "Module 5: 3D Vision and Motion",
+      "topics": [
+        { "id": "ktu-cv-m5-t1", "title": "Stereo Vision and Depth Estimation", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cv-m5-t2", "title": "Optical Flow: Lucas-Kanade", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cv-m5-t3", "title": "Structure from Motion", "estimatedMinutes": 55, "difficulty": "hard", "xp": 45, "resources": [] }
+      ]
+    }
+  ]
+}

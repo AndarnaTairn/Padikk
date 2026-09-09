@@ -1,0 +1,56 @@
+﻿{
+  "id": "ktu-2019-cse-s7-computer-networks",
+  "name": "Computer Networks",
+  "type": "core",
+  "modules": [
+    {
+      "id": "ktu-cn-m1",
+      "title": "Module 1: Introduction and Physical Layer",
+      "topics": [
+        { "id": "ktu-cn-m1-t1", "title": "Network Models: OSI and TCP/IP", "estimatedMinutes": 45, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-cn-m1-t2", "title": "Transmission Media", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-cn-m1-t3", "title": "Multiplexing: FDM, TDM, WDM", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cn-m1-t4", "title": "Switching: Circuit, Packet, Message", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cn-m2",
+      "title": "Module 2: Data Link Layer",
+      "topics": [
+        { "id": "ktu-cn-m2-t1", "title": "Error Detection and Correction", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-cn-m2-t2", "title": "Sliding Window Protocols: Go-Back-N, Selective Repeat", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cn-m2-t3", "title": "HDLC and PPP", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cn-m2-t4", "title": "MAC Sublayer: Ethernet and CSMA/CD", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cn-m3",
+      "title": "Module 3: Network Layer",
+      "topics": [
+        { "id": "ktu-cn-m3-t1", "title": "IPv4 Addressing and Subnetting", "estimatedMinutes": 60, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cn-m3-t2", "title": "Routing Algorithms: Distance Vector, Link State", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cn-m3-t3", "title": "IPv6 and Transition Mechanisms", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cn-m3-t4", "title": "ICMP and ARP", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cn-m4",
+      "title": "Module 4: Transport Layer",
+      "topics": [
+        { "id": "ktu-cn-m4-t1", "title": "UDP: Connectionless Transport", "estimatedMinutes": 35, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-cn-m4-t2", "title": "TCP: Connection Management and Flow Control", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-cn-m4-t3", "title": "TCP Congestion Control", "estimatedMinutes": 50, "difficulty": "hard", "xp": 35, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-cn-m5",
+      "title": "Module 5: Application Layer and Network Security",
+      "topics": [
+        { "id": "ktu-cn-m5-t1", "title": "DNS: Domain Name System", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cn-m5-t2", "title": "HTTP and HTTPS", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-cn-m5-t3", "title": "Email Protocols: SMTP, POP3, IMAP", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-cn-m5-t4", "title": "Network Security: Cryptography Basics, TLS", "estimatedMinutes": 50, "difficulty": "hard", "xp": 35, "resources": [] }
+      ]
+    }
+  ]
+}

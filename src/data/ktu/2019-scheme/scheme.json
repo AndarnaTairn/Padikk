@@ -1,0 +1,16 @@
+﻿{
+  "id": "ktu-2019",
+  "name": "2019 Scheme",
+  "semesters": [
+    { "id": "ktu-2019-s1", "number": 1, "label": "Semester 1", "hasData": false },
+    { "id": "ktu-2019-s2", "number": 2, "label": "Semester 2", "hasData": false },
+    { "id": "ktu-2019-s3", "number": 3, "label": "Semester 3", "hasData": false },
+    { "id": "ktu-2019-s4", "number": 4, "label": "Semester 4", "hasData": false },
+    { "id": "ktu-2019-s5", "number": 5, "label": "Semester 5", "hasData": false },
+    { "id": "ktu-2019-s6", "number": 6, "label": "Semester 6", "hasData": false },
+    { "id": "ktu-2019-s7", "number": 7, "label": "Semester 7", "hasData": true, "branches": [
+      { "id": "ktu-2019-s7-cse", "name": "Computer Science and Engineering", "shortName": "CSE" }
+    ]},
+    { "id": "ktu-2019-s8", "number": 8, "label": "Semester 8", "hasData": false }
+  ]
+}

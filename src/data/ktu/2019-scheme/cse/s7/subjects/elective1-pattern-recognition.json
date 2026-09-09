@@ -1,0 +1,51 @@
+﻿{
+  "id": "ktu-2019-cse-s7-pattern-recognition",
+  "name": "Pattern Recognition",
+  "type": "elective",
+  "modules": [
+    {
+      "id": "ktu-pr-m1",
+      "title": "Module 1: Introduction and Statistical Pattern Recognition",
+      "topics": [
+        { "id": "ktu-pr-m1-t1", "title": "Design Cycle of Pattern Recognition Systems", "estimatedMinutes": 40, "difficulty": "easy", "xp": 25, "resources": [] },
+        { "id": "ktu-pr-m1-t2", "title": "Bayesian Decision Theory", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-pr-m1-t3", "title": "Maximum Likelihood Estimation", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-pr-m2",
+      "title": "Module 2: Linear Discriminant Functions",
+      "topics": [
+        { "id": "ktu-pr-m2-t1", "title": "Perceptron Algorithm and Gradient Descent", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-pr-m2-t2", "title": "Fisher Linear Discriminant", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-pr-m2-t3", "title": "Support Vector Machines in Classification", "estimatedMinutes": 55, "difficulty": "hard", "xp": 45, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-pr-m3",
+      "title": "Module 3: Non-Parametric Methods",
+      "topics": [
+        { "id": "ktu-pr-m3-t1", "title": "Density Estimation: Parzen Window, K-NN", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-pr-m3-t2", "title": "Nearest Neighbour Classification", "estimatedMinutes": 40, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-pr-m4",
+      "title": "Module 4: Clustering",
+      "topics": [
+        { "id": "ktu-pr-m4-t1", "title": "Clustering Criteria and Algorithms", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-pr-m4-t2", "title": "K-Means and Fuzzy C-Means", "estimatedMinutes": 50, "difficulty": "medium", "xp": 35, "resources": [] },
+        { "id": "ktu-pr-m4-t3", "title": "Hierarchical Clustering and Dendrograms", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] }
+      ]
+    },
+    {
+      "id": "ktu-pr-m5",
+      "title": "Module 5: Feature Selection and Extraction",
+      "topics": [
+        { "id": "ktu-pr-m5-t1", "title": "Feature Selection: Filter, Wrapper Methods", "estimatedMinutes": 45, "difficulty": "medium", "xp": 30, "resources": [] },
+        { "id": "ktu-pr-m5-t2", "title": "Principal Component Analysis in Feature Extraction", "estimatedMinutes": 55, "difficulty": "hard", "xp": 40, "resources": [] },
+        { "id": "ktu-pr-m5-t3", "title": "Independent Component Analysis", "estimatedMinutes": 50, "difficulty": "hard", "xp": 40, "resources": [] }
+      ]
+    }
+  ]
+}
